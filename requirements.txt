@@ -1,0 +1,35 @@
+# NOVA - Neural Optimized Virtual Assistant
+# Core Dependencies
+
+PyQt6>=6.6.0
+httpx>=0.27.0
+certifi>=2024.2.2
+python-dotenv>=1.0.0
+psutil>=5.9.0
+requests>=2.32.0
+pyautogui>=0.9.54
+pygetwindow>=0.0.9
+pyperclip>=1.8.2
+Pillow>=10.0.0
+
+# Web Search (returns actual results, no API key needed)
+duckduckgo-search>=7.0.0
+
+# Optional - Web Automation (full browser interaction)
+# playwright>=1.40.0
+# After installing: playwright install chromium
+
+# Optional - Volume Control
+# pycaw>=20230407
+
+# Voice (TTS + mic + optional wake word)
+edge-tts>=6.1.0
+SpeechRecognition>=3.10.0
+PyAudio>=0.2.14
+# Wake: default "Hey Nova" uses SpeechRecognition + numpy (phrase). Optional local engine:
+# openwakeword>=0.6.0
+# onnxruntime>=1.16.0
+numpy>=1.24.0
+
+# Build Windows .exe: pip install -r requirements-build.txt && pyinstaller NOVA.spec
+# Picovoice (optional): pvporcupine>=3.0.0

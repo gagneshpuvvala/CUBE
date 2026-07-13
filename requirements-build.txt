@@ -1,0 +1,2 @@
+# One-time / CI dependency for packaging NOVA.exe
+pyinstaller>=6.3.0
