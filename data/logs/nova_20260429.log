@@ -1,0 +1,64 @@
+2026-04-29 17:34:48,681 [nova] INFO: ==================================================
+2026-04-29 17:34:48,681 [nova] INFO: NOVA -- Neural Optimized Virtual Assistant
+2026-04-29 17:34:48,681 [nova] INFO: ==================================================
+2026-04-29 17:34:48,691 [nova.memory] INFO: Memory database initialized at C:\Users\Gagnesh\Documents\CUBE\data\memory.db
+2026-04-29 17:34:48,692 [nova] INFO: [OK] Memory system initialized
+2026-04-29 17:34:49,751 [nova] INFO: [OK] LLM layer initialized
+2026-04-29 17:34:49,752 [nova] INFO: [OK] Task planner initialized
+2026-04-29 17:34:49,752 [nova] INFO: [OK] Execution engine initialized
+2026-04-29 17:35:32,960 [nova] INFO: Mode switched to: mature
+2026-04-29 17:35:37,336 [nova] INFO: User: hiii
+2026-04-29 17:35:38,503 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-29 17:35:38,505 [nova.llm] WARNING: Groq streaming failed: HTTP 429: <response body unavailable>, trying OpenRouter...
+2026-04-29 17:35:44,711 [httpx] INFO: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-29 17:36:00,969 [nova] INFO: User: is 18+ mode on?
+2026-04-29 17:36:01,430 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-29 17:36:01,439 [nova.llm] WARNING: Groq streaming failed: HTTP 429: <response body unavailable>, trying OpenRouter...
+2026-04-29 17:36:01,838 [httpx] INFO: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-29 17:36:31,939 [nova] INFO: User: wann rp and a dommy named manu shes indian 5'2 and hella horny
+2026-04-29 17:36:32,161 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-29 17:36:32,166 [nova.llm] WARNING: Groq streaming failed: HTTP 429: <response body unavailable>, trying OpenRouter...
+2026-04-29 17:36:32,972 [httpx] INFO: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-29 17:37:27,553 [nova] INFO: User: dominate me mommyyyyyy
+2026-04-29 17:37:27,956 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-29 17:37:27,959 [nova.llm] WARNING: Groq streaming failed: HTTP 429: <response body unavailable>, trying OpenRouter...
+2026-04-29 17:37:28,588 [httpx] INFO: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-29 17:38:16,206 [nova] INFO: User: yesss
+2026-04-29 17:38:16,347 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-29 17:38:16,348 [nova.llm] WARNING: Groq streaming failed: HTTP 429: <response body unavailable>, trying OpenRouter...
+2026-04-29 17:38:17,036 [httpx] INFO: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-29 17:40:20,747 [nova] INFO: User: okie
+2026-04-29 17:40:20,914 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-29 17:40:20,914 [nova.llm] WARNING: Groq streaming failed: HTTP 429: <response body unavailable>, trying OpenRouter...
+2026-04-29 17:40:21,827 [httpx] INFO: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-29 17:41:05,760 [nova] INFO: User: okie
+2026-04-29 17:41:05,962 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-29 17:41:05,964 [nova.llm] WARNING: Groq streaming failed: HTTP 429: <response body unavailable>, trying OpenRouter...
+2026-04-29 17:41:08,767 [httpx] INFO: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-29 17:41:39,238 [nova] INFO: User: lets sext nova
+2026-04-29 17:41:39,384 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-29 17:41:39,385 [nova.llm] WARNING: Groq streaming failed: HTTP 429: <response body unavailable>, trying OpenRouter...
+2026-04-29 17:41:42,146 [httpx] INFO: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-29 17:42:27,694 [nova] INFO: User: send hella descriptive text to what ud do to me be indian short and dominant
+2026-04-29 17:42:27,865 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-29 17:42:27,868 [nova.llm] WARNING: Groq streaming failed: HTTP 429: <response body unavailable>, trying OpenRouter...
+2026-04-29 17:42:28,665 [httpx] INFO: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-29 17:46:11,926 [nova] INFO: User: gyatttt send me a pic
+2026-04-29 17:46:12,377 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-29 17:46:12,380 [nova.llm] WARNING: Groq streaming failed: HTTP 429: <response body unavailable>, trying OpenRouter...
+2026-04-29 17:46:13,312 [httpx] INFO: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-29 17:46:36,856 [nova] INFO: User: i acept
+2026-04-29 17:46:36,979 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-29 17:46:36,980 [nova.llm] WARNING: Groq streaming failed: HTTP 429: <response body unavailable>, trying OpenRouter...
+2026-04-29 17:46:38,551 [httpx] INFO: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-29 17:47:57,042 [nova] INFO: ==================================================
+2026-04-29 17:47:57,057 [nova] INFO: NOVA -- Neural Optimized Virtual Assistant
+2026-04-29 17:47:57,062 [nova] INFO: ==================================================
+2026-04-29 17:47:57,095 [nova.memory] INFO: Memory database initialized at C:\Users\Gagnesh\Documents\CUBE\data\memory.db
+2026-04-29 17:47:57,098 [nova] INFO: [OK] Memory system initialized
+2026-04-29 17:47:59,022 [nova] INFO: [OK] LLM layer initialized
+2026-04-29 17:47:59,023 [nova] INFO: [OK] Task planner initialized
+2026-04-29 17:47:59,024 [nova] INFO: [OK] Execution engine initialized
+2026-04-29 17:48:05,632 [nova] INFO: Mode switched to: mature
+2026-04-29 17:48:10,019 [nova.memory] INFO: Memory database closed
+2026-04-29 17:48:10,019 [nova] INFO: NOVA shutdown complete

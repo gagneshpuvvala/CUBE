@@ -1,0 +1,10 @@
+2026-04-21 22:00:56,503 [nova] INFO: ==================================================
+2026-04-21 22:00:56,503 [nova] INFO: NOVA -- Neural Optimized Virtual Assistant
+2026-04-21 22:00:56,504 [nova] INFO: ==================================================
+2026-04-21 22:00:56,547 [nova.memory] INFO: Memory database initialized at C:\Users\Gagnesh\Documents\CUBE\data\memory.db
+2026-04-21 22:00:56,548 [nova] INFO: [OK] Memory system initialized
+2026-04-21 22:00:57,802 [nova] INFO: [OK] LLM layer initialized
+2026-04-21 22:00:57,803 [nova] INFO: [OK] Task planner initialized
+2026-04-21 22:00:57,804 [nova] INFO: [OK] Execution engine initialized
+2026-04-21 22:01:07,047 [nova.memory] INFO: Memory database closed
+2026-04-21 22:01:07,048 [nova] INFO: NOVA shutdown complete

@@ -1,0 +1,34 @@
+2026-04-20 16:55:16,328 [cube] INFO: CUBE — Cognitive Unified Behavior Engine
+2026-04-20 16:55:16,351 [cube.memory] INFO: Memory database initialized at C:\Users\Gagnesh\Documents\CUBE\data\memory.db
+2026-04-20 16:55:47,364 [cube] INFO: ==================================================
+2026-04-20 16:55:47,365 [cube] INFO: CUBE -- Cognitive Unified Behavior Engine
+2026-04-20 16:55:47,365 [cube] INFO: ==================================================
+2026-04-20 16:55:47,368 [cube.memory] INFO: Memory database initialized at C:\Users\Gagnesh\Documents\CUBE\data\memory.db
+2026-04-20 16:55:47,368 [cube] INFO: [OK] Memory system initialized
+2026-04-20 16:55:48,324 [cube] INFO: [OK] LLM layer initialized
+2026-04-20 16:55:48,325 [cube] INFO: [OK] Task planner initialized
+2026-04-20 16:55:48,325 [cube] INFO: [OK] Execution engine initialized
+2026-04-20 17:01:26,886 [cube] INFO: ==================================================
+2026-04-20 17:01:26,886 [cube] INFO: CUBE -- Cognitive Unified Behavior Engine
+2026-04-20 17:01:26,886 [cube] INFO: ==================================================
+2026-04-20 17:01:26,889 [cube.memory] INFO: Memory database initialized at C:\Users\Gagnesh\Documents\CUBE\data\memory.db
+2026-04-20 17:01:26,889 [cube] INFO: [OK] Memory system initialized
+2026-04-20 17:01:27,972 [cube] INFO: [OK] LLM layer initialized
+2026-04-20 17:01:27,972 [cube] INFO: [OK] Task planner initialized
+2026-04-20 17:01:27,972 [cube] INFO: [OK] Execution engine initialized
+2026-04-20 17:02:31,775 [cube.memory] INFO: Memory database closed
+2026-04-20 17:02:31,776 [cube] INFO: CUBE shutdown complete
+2026-04-20 17:03:23,555 [cube] INFO: ==================================================
+2026-04-20 17:03:23,556 [cube] INFO: CUBE -- Cognitive Unified Behavior Engine
+2026-04-20 17:03:23,556 [cube] INFO: ==================================================
+2026-04-20 17:03:23,570 [cube.memory] INFO: Memory database initialized at C:\Users\Gagnesh\Documents\CUBE\data\memory.db
+2026-04-20 17:03:23,571 [cube] INFO: [OK] Memory system initialized
+2026-04-20 17:03:24,594 [cube] INFO: [OK] LLM layer initialized
+2026-04-20 17:03:24,594 [cube] INFO: [OK] Task planner initialized
+2026-04-20 17:03:24,594 [cube] INFO: [OK] Execution engine initialized
+2026-04-20 17:03:48,097 [cube] INFO: User: hii
+2026-04-20 17:03:48,820 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 17:03:48,823 [cube.executor] INFO: Executing plan: hii (1 steps)
+2026-04-20 17:04:02,450 [cube] INFO: User: whast you rname
+2026-04-20 17:04:02,896 [httpx] INFO: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-20 17:04:02,897 [cube.executor] INFO: Executing plan: whast you rname (1 steps)
